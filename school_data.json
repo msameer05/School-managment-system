@@ -1,0 +1,20 @@
+{
+    "Students": [
+        {
+            "name": "sameer",
+            "age": 21,
+            "email": "sameerakhound05@gmail.com",
+            "Roll_no": "1",
+            "Grades": {}
+        }
+    ],
+    "Teachers": [
+        {
+            "name": "jammal",
+            "age": 45,
+            "email": "jamaludin@gmail.com",
+            "Subject": "oops",
+            "Emp_id": "11"
+        }
+    ]
+}
