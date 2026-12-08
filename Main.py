@@ -65,7 +65,30 @@ class Students(persons):
         print(f"student {name} registered successfully. ")
 
     def show_details(self):
-                pass
+        roll_no = input("Enter your roll number : ")
+        for s in data["Students"]:
+            if s["Roll_no"] == roll_no:
+                grades = s["Grades"]
+                avg = sum(grades.values()) / len(grades) if grades else 0
+
+                print(f'\n Name : {s["name"]}')
+                print(f' Roll no : {s["Roll_no"]}')
+                print(f' Grades : {grades}')
+                print(f' Average : {avg:.1f}')
+                return
+
+    def add_grade(self):
+        roll_no = input("Enter your roll number : ")
+        subject = input("Enter your subject : ")
+        Marks = float(input("Marks obtained : "))
+
+        for i in data["Students"]:
+            if i ["Roll_no"] == roll_no:
+                i["Grades"][subject] = Marks
+                save()
+                print(f"Grade added for student {i['name']} in subject {subject}.")
+                return
+        print("Student not found.")
 
 class Teachers(persons):
     def get_Roles(self):
@@ -98,7 +121,15 @@ class Teachers(persons):
         print(f"Teacher {name} registered successfully.")
 
     def show_details(self):
-        pass
+        emp_id = input("Employee ID : ")
+
+        for t in data["Teachers"]:
+            if t["Emp_id"] == emp_id:
+                print(f'\n Name : {t["name"]}')
+                print(f'\n Subject : {t["Subject"]}')
+                print(f'\n Emp_ID : {t["Emp_id"]}')
+                return
+        print("Teacher not found.")
 
 
 stud = Students()
@@ -118,10 +149,10 @@ if choice == 1:
 elif choice == 2:
     tech.register()
 elif choice == 3:
-    pass
+    stud.add_grade()
 elif choice == 4:
-    pass
+    stud.show_details()
 elif choice == 5:
-    pass
+    tech.show_details()
 else:
     print("Invalid choice. please try again.")

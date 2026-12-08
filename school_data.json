@@ -5,7 +5,9 @@
             "age": 21,
             "email": "sameerakhound05@gmail.com",
             "Roll_no": "1",
-            "Grades": {}
+            "Grades": {
+                "math": 67.0
+            }
         }
     ],
     "Teachers": [
